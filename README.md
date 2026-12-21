@@ -6,7 +6,7 @@ Explore interactive examples and preview appearance, text-size, contrast, and mo
 
 This repository publishes a static snapshot of the guide. The working source lives in the [Jin repository](https://github.com/Rynaro/jin/tree/main/jin-gui/src/design-system). The accompanying [design-system handbook](https://github.com/Rynaro/jin/tree/main/docs/design-system) explains its foundations, components, product patterns, research, and governance.
 
-The guide snapshot documents 23 components, 65 tokens, and 32 research references. `SOURCE_COMMIT` records the Jin source revision used to prepare this release. Create a new export when the source changes.
+The guide snapshot documents 24 components, 65 tokens, and 32 research references. `SOURCE_COMMIT` records the Jin source revision used to prepare this release. Create a new export when the source changes.
 
 ## Reproduce a snapshot
 
